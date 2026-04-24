@@ -15,9 +15,9 @@ const Contact = () => {
   return (
     <section id="contact" className="py-24 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          
+
           {/* Contact Info Side */}
           <div>
             <div className="mb-2 flex items-center gap-4">
@@ -41,7 +41,7 @@ const Contact = () => {
                   <p className="text-steel">{personalInfo.email}</p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="bg-light p-4 rounded-full text-accent mr-6">
                   <Phone className="w-6 h-6" />
@@ -74,7 +74,7 @@ const Contact = () => {
                   type="text"
                   id="name"
                   value={formData.name}
-                  onChange={(e) => setFormData({...formData, name: e.target.value})}
+                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   required
                   className="w-full px-4 py-3 rounded-sm border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition-colors"
                   placeholder="John Smith"
@@ -86,7 +86,7 @@ const Contact = () => {
                   type="email"
                   id="email"
                   value={formData.email}
-                  onChange={(e) => setFormData({...formData, email: e.target.value})}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   required
                   className="w-full px-4 py-3 rounded-sm border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition-colors"
                   placeholder="john@example.com"
@@ -98,7 +98,7 @@ const Contact = () => {
                   id="message"
                   rows={5}
                   value={formData.message}
-                  onChange={(e) => setFormData({...formData, message: e.target.value})}
+                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   required
                   className="w-full px-4 py-3 rounded-sm border border-gray-300 focus:ring-2 focus:ring-accent focus:border-accent outline-none transition-colors resize-none"
                   placeholder="Tell me about your structural or site planning needs..."
